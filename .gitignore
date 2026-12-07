@@ -1,0 +1,20 @@
+# media and renders: keep this repo scripts-only
+*.mov
+*.mp4
+*.mxf
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.exr
+*.drp
+*.drt
+# logs and local config
+*.log
+*.local.lua
+.env
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
